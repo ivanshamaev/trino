@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="614" viewBox="0 0 1200 614" role="img" aria-label="Медиана и диапазон времени Hash Join при 2 и 3 ГиБ на воркер. Colocated и shuffle."><rect width="1200" height="614" fill="#fbfcff"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="45" font-size="27" fill="#142e45" text-anchor="start" font-weight="700">Hash Join   /   20 млн × 20 млн строк</text>
+<text x="32" y="76" font-size="16" fill="#4d657b" text-anchor="start" font-weight="400">Время запроса в секундах  ·  два воркера  ·  одинаковые бакеты на обеих сторонах</text>
+<circle cx="880" cy="45" r="7" fill="#04776f"/>
+<text x="895" y="51" font-size="18" fill="#04776f" text-anchor="start" font-weight="700">Colocated</text>
+<circle cx="1050" cy="45" r="7" fill="#ae4918"/>
+<text x="1065" y="51" font-size="18" fill="#ae4918" text-anchor="start" font-weight="700">Shuffle</text>
+<text x="71" y="157" font-size="16" fill="#4d657b" text-anchor="middle" font-weight="700">Бакеты</text>
+<rect x="20" y="175" width="1160" height="89" fill="#eff4f9" rx="6"/>
+<text x="70" y="227" font-size="20" fill="#142e45" text-anchor="middle" font-weight="700">32</text>
+<text x="70" y="316" font-size="20" fill="#142e45" text-anchor="middle" font-weight="700">64</text>
+<rect x="20" y="353" width="1160" height="89" fill="#eff4f9" rx="6"/>
+<text x="70" y="405" font-size="20" fill="#142e45" text-anchor="middle" font-weight="700">128</text>
+<text x="70" y="494" font-size="20" fill="#142e45" text-anchor="middle" font-weight="700">256</text>
+<text x="353.5" y="124" font-size="19" fill="#142e45" text-anchor="middle" font-weight="700">2 ГиБ на воркер</text>
+<path d="M148.0 173 L148.0 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="148.0" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">0</text>
+<path d="M206.71428571428572 173 L206.71428571428572 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="206.71428571428572" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">5</text>
+<path d="M265.42857142857144 173 L265.42857142857144 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="265.42857142857144" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">10</text>
+<path d="M324.1428571428571 173 L324.1428571428571 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="324.1428571428571" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">15</text>
+<path d="M382.85714285714283 173 L382.85714285714283 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="382.85714285714283" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">20</text>
+<path d="M441.57142857142856 173 L441.57142857142856 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="441.57142857142856" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">25</text>
+<path d="M500.2857142857143 173 L500.2857142857143 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="500.2857142857143" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">30</text>
+<path d="M559.0 173 L559.0 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="559.0" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">35</text>
+<text x="158" y="208" font-size="16" fill="#04776f" text-anchor="start" font-weight="700">Лимит памяти  ·  0/3</text>
+<path d="M148 236 L423.61317108571427 236" stroke="#ae4918" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M423.61317108571427 236 L458.3371871714286 236" stroke="#ae4918" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M423.61317108571427 230 L423.61317108571427 242" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M458.3371871714286 230 L458.3371871714286 242" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="436.35735339999997" cy="236" r="7" fill="#ae4918"/>
+<text x="471.3371871714286" y="242" font-size="16" fill="#ae4918" text-anchor="start" font-weight="700">24,56</text>
+<text x="158" y="297" font-size="16" fill="#04776f" text-anchor="start" font-weight="700">Лимит памяти  ·  0/3</text>
+<path d="M148 325 L435.7238497428571 325" stroke="#ae4918" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M435.7238497428571 325 L458.08751054285716 325" stroke="#ae4918" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M435.7238497428571 319 L435.7238497428571 331" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M458.08751054285716 319 L458.08751054285716 331" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="439.17580351428575" cy="325" r="7" fill="#ae4918"/>
+<text x="471.08751054285716" y="331" font-size="16" fill="#ae4918" text-anchor="start" font-weight="700">24,80</text>
+<path d="M148 380 L254.78674805714286 380" stroke="#04776f" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M254.78674805714286 380 L270.2532182285714 380" stroke="#04776f" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M254.78674805714286 374 L254.78674805714286 386" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M270.2532182285714 374 L270.2532182285714 386" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="260.56484439999997" cy="380" r="7" fill="#04776f"/>
+<text x="283.2532182285714" y="386" font-size="16" fill="#04776f" text-anchor="start" font-weight="700">9,59</text>
+<path d="M148 414 L430.58987260000004 414" stroke="#ae4918" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M430.58987260000004 414 L448.8752156285714 414" stroke="#ae4918" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M430.58987260000004 408 L430.58987260000004 420" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M448.8752156285714 408 L448.8752156285714 420" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="443.2700211142857" cy="414" r="7" fill="#ae4918"/>
+<text x="461.8752156285714" y="420" font-size="16" fill="#ae4918" text-anchor="start" font-weight="700">25,14</text>
+<text x="158" y="475" font-size="16" fill="#04776f" text-anchor="start" font-weight="700">Лимит памяти  ·  0/3</text>
+<path d="M148 503 L437.84244905714286 503" stroke="#ae4918" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M437.84244905714286 503 L453.8180542857143 503" stroke="#ae4918" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M437.84244905714286 497 L437.84244905714286 509" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M453.8180542857143 497 L453.8180542857143 509" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="452.82092131428567" cy="503" r="7" fill="#ae4918"/>
+<text x="466.8180542857143" y="509" font-size="16" fill="#ae4918" text-anchor="start" font-weight="700">25,96</text>
+<text x="888.5" y="124" font-size="19" fill="#142e45" text-anchor="middle" font-weight="700">3 ГиБ на воркер</text>
+<path d="M683.0 173 L683.0 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="683.0" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">0</text>
+<path d="M741.7142857142857 173 L741.7142857142857 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="741.7142857142857" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">5</text>
+<path d="M800.4285714285714 173 L800.4285714285714 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="800.4285714285714" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">10</text>
+<path d="M859.1428571428571 173 L859.1428571428571 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="859.1428571428571" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">15</text>
+<path d="M917.8571428571429 173 L917.8571428571429 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="917.8571428571429" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">20</text>
+<path d="M976.5714285714286 173 L976.5714285714286 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="976.5714285714286" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">25</text>
+<path d="M1035.2857142857142 173 L1035.2857142857142 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="1035.2857142857142" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">30</text>
+<path d="M1094.0 173 L1094.0 524" stroke="#dbe5ed" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="1094.0" y="157" font-size="14" fill="#4d657b" text-anchor="middle" font-weight="400">35</text>
+<path d="M683 202 L795.4827148571428 202" stroke="#04776f" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M795.4827148571428 202 L797.3138255428571 202" stroke="#04776f" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M795.4827148571428 196 L795.4827148571428 208" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M797.3138255428571 196 L797.3138255428571 208" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="796.3734105714285" cy="202" r="7" fill="#04776f"/>
+<text x="810.3138255428571" y="208" font-size="16" fill="#04776f" text-anchor="start" font-weight="700">9,65</text>
+<path d="M683 236 L982.7271751999999 236" stroke="#ae4918" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M982.7271751999999 236 L1045.886625542857 236" stroke="#ae4918" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M982.7271751999999 230 L982.7271751999999 242" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M1045.886625542857 230 L1045.886625542857 242" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="986.3739547142857" cy="236" r="7" fill="#ae4918"/>
+<text x="1058.886625542857" y="242" font-size="16" fill="#ae4918" text-anchor="start" font-weight="700">25,83</text>
+<path d="M683 291 L796.9243736857143 291" stroke="#04776f" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M796.9243736857143 291 L815.2878654285714 291" stroke="#04776f" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M796.9243736857143 285 L796.9243736857143 297" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M815.2878654285714 285 L815.2878654285714 297" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="801.8149801142857" cy="291" r="7" fill="#04776f"/>
+<text x="828.2878654285714" y="297" font-size="16" fill="#04776f" text-anchor="start" font-weight="700">10,12</text>
+<path d="M683 325 L962.6083729142857 325" stroke="#ae4918" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M962.6083729142857 325 L987.1296428 325" stroke="#ae4918" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M962.6083729142857 319 L962.6083729142857 331" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M987.1296428 319 L987.1296428 331" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="967.5051443428572" cy="325" r="7" fill="#ae4918"/>
+<text x="1000.1296428" y="331" font-size="16" fill="#ae4918" text-anchor="start" font-weight="700">24,23</text>
+<path d="M683 380 L792.3156545428571 380" stroke="#04776f" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M792.3156545428571 380 L802.9695848 380" stroke="#04776f" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M792.3156545428571 374 L792.3156545428571 386" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M802.9695848 374 L802.9695848 386" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="797.0746235428571" cy="380" r="7" fill="#04776f"/>
+<text x="815.9695848" y="386" font-size="16" fill="#04776f" text-anchor="start" font-weight="700">9,71</text>
+<path d="M683 414 L972.9224648857144 414" stroke="#ae4918" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M972.9224648857144 414 L981.1298413142857 414" stroke="#ae4918" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M972.9224648857144 408 L972.9224648857144 420" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M981.1298413142857 408 L981.1298413142857 420" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="977.4411750285715" cy="414" r="7" fill="#ae4918"/>
+<text x="994.1298413142857" y="420" font-size="16" fill="#ae4918" text-anchor="start" font-weight="700">25,07</text>
+<path d="M683 469 L799.2933659428571 469" stroke="#04776f" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M799.2933659428571 469 L806.3891048 469" stroke="#04776f" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M799.2933659428571 463 L799.2933659428571 475" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M806.3891048 463 L806.3891048 475" stroke="#04776f" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="801.1455785428572" cy="469" r="7" fill="#04776f"/>
+<text x="819.3891048" y="475" font-size="16" fill="#04776f" text-anchor="start" font-weight="700">10,06</text>
+<path d="M683 503 L973.1561242571429 503" stroke="#ae4918" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M973.1561242571429 503 L988.1885431999999 503" stroke="#ae4918" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M973.1561242571429 497 L973.1561242571429 509" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M988.1885431999999 497 L988.1885431999999 509" stroke="#ae4918" stroke-width="2" stroke-linecap="round" fill="none"/>
+<circle cx="976.9365961999999" cy="503" r="7" fill="#ae4918"/>
+<text x="1001.1885431999999" y="509" font-size="16" fill="#ae4918" text-anchor="start" font-weight="700">25,03</text>
+<text x="32" y="561" font-size="16" fill="#4d657b" text-anchor="start" font-weight="400">Точка — медиана. Поперечные отметки — минимальное и максимальное время успешных запросов.</text>
+<text x="32" y="588" font-size="16" fill="#4d657b" text-anchor="start" font-weight="400">Лимит относится к пользовательской памяти одного запроса на воркере. Время до отказа не показано.</text>
+</g></svg>
