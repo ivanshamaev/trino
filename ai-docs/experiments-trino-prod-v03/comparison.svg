@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="862" viewBox="0 0 1200 862" role="img" aria-label="Сравнение медиан времени и CPU для двух схем бакетирования"><rect width="1200" height="862" fill="#fafcfe"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="28" y="39" font-size="27" fill="#17304a" text-anchor="start" font-weight="700">20 млн × 20 млн строк</text>
+<text x="28" y="68" font-size="17" fill="#536780" text-anchor="start" font-weight="400">Медианы успешных запусков на одном VPS</text>
+<rect x="775" y="35" width="24" height="13" fill="#2063ba" rx="3"/>
+<text x="809" y="48" font-size="17" fill="#2063ba" text-anchor="start" font-weight="700">128 бакетов</text>
+<rect x="976" y="35" width="24" height="13" fill="#b74a19" rx="3"/>
+<text x="1010" y="48" font-size="17" fill="#b74a19" text-anchor="start" font-weight="700">256 бакетов</text>
+<text x="28" y="111" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">План</text>
+<text x="258" y="111" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">Время запроса, с</text>
+<text x="258.0" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">0</text>
+<text x="351.25" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">25</text>
+<text x="444.5" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">50</text>
+<text x="537.75" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">75</text>
+<text x="631.0" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">100</text>
+<text x="732" y="111" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">CPU всех JVM, ядро·с</text>
+<text x="732.0" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">0</text>
+<text x="825.25" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">175</text>
+<text x="918.5" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">350</text>
+<text x="1011.75" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">525</text>
+<text x="1105.0" y="139" font-size="13" fill="#536780" text-anchor="middle" font-weight="400">700</text>
+<rect x="20" y="151" width="1160" height="38" fill="#e6eef7" rx="5"/>
+<text x="34" y="176" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">8 воркеров  ·  608 МиБ на воркер</text>
+<rect x="20" y="189" width="1160" height="68" fill="#f1f5fa" rx="0"/>
+<text x="34" y="229" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">Hash локально</text>
+<path d="M258.0 189 L258.0 257" stroke="#dce5ed" fill="none"/>
+<path d="M351.25 189 L351.25 257" stroke="#dce5ed" fill="none"/>
+<path d="M444.5 189 L444.5 257" stroke="#dce5ed" fill="none"/>
+<path d="M537.75 189 L537.75 257" stroke="#dce5ed" fill="none"/>
+<path d="M631.0 189 L631.0 257" stroke="#dce5ed" fill="none"/>
+<text x="270" y="215" font-size="14" fill="#2063ba" text-anchor="start" font-weight="400">Лимит памяти</text>
+<text x="270" y="240" font-size="14" fill="#b74a19" text-anchor="start" font-weight="400">Лимит памяти</text>
+<path d="M732.0 189 L732.0 257" stroke="#dce5ed" fill="none"/>
+<path d="M825.25 189 L825.25 257" stroke="#dce5ed" fill="none"/>
+<path d="M918.5 189 L918.5 257" stroke="#dce5ed" fill="none"/>
+<path d="M1011.75 189 L1011.75 257" stroke="#dce5ed" fill="none"/>
+<path d="M1105.0 189 L1105.0 257" stroke="#dce5ed" fill="none"/>
+<text x="744" y="215" font-size="14" fill="#2063ba" text-anchor="start" font-weight="400">Лимит памяти</text>
+<text x="744" y="240" font-size="14" fill="#b74a19" text-anchor="start" font-weight="400">Лимит памяти</text>
+<text x="34" y="297" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">Merge локально</text>
+<path d="M258.0 257 L258.0 325" stroke="#dce5ed" fill="none"/>
+<path d="M351.25 257 L351.25 325" stroke="#dce5ed" fill="none"/>
+<path d="M444.5 257 L444.5 325" stroke="#dce5ed" fill="none"/>
+<path d="M537.75 257 L537.75 325" stroke="#dce5ed" fill="none"/>
+<path d="M631.0 257 L631.0 325" stroke="#dce5ed" fill="none"/>
+<rect x="258" y="270" width="195.73978069" height="14" fill="#2063ba" rx="2"/>
+<text x="462.73978069" y="283" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">52,5</text>
+<rect x="258" y="295" width="181.87829501" height="14" fill="#b74a19" rx="2"/>
+<text x="448.87829501" y="308" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">48,8</text>
+<path d="M732.0 257 L732.0 325" stroke="#dce5ed" fill="none"/>
+<path d="M825.25 257 L825.25 325" stroke="#dce5ed" fill="none"/>
+<path d="M918.5 257 L918.5 325" stroke="#dce5ed" fill="none"/>
+<path d="M1011.75 257 L1011.75 325" stroke="#dce5ed" fill="none"/>
+<path d="M1105.0 257 L1105.0 325" stroke="#dce5ed" fill="none"/>
+<rect x="732" y="270" width="189.80371428571425" height="14" fill="#2063ba" rx="2"/>
+<text x="930.8037142857142" y="283" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">356,2</text>
+<rect x="732" y="295" width="189.36677142857144" height="14" fill="#b74a19" rx="2"/>
+<text x="930.3667714285714" y="308" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">355,4</text>
+<rect x="20" y="325" width="1160" height="68" fill="#f1f5fa" rx="0"/>
+<text x="34" y="365" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">Hash shuffle</text>
+<path d="M258.0 325 L258.0 393" stroke="#dce5ed" fill="none"/>
+<path d="M351.25 325 L351.25 393" stroke="#dce5ed" fill="none"/>
+<path d="M444.5 325 L444.5 393" stroke="#dce5ed" fill="none"/>
+<path d="M537.75 325 L537.75 393" stroke="#dce5ed" fill="none"/>
+<path d="M631.0 325 L631.0 393" stroke="#dce5ed" fill="none"/>
+<rect x="258" y="338" width="222.9392279" height="14" fill="#2063ba" rx="2"/>
+<text x="489.9392279" y="351" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">59,8</text>
+<rect x="258" y="363" width="177.00052925000003" height="14" fill="#b74a19" rx="2"/>
+<text x="444.00052925" y="376" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">47,5</text>
+<path d="M732.0 325 L732.0 393" stroke="#dce5ed" fill="none"/>
+<path d="M825.25 325 L825.25 393" stroke="#dce5ed" fill="none"/>
+<path d="M918.5 325 L918.5 393" stroke="#dce5ed" fill="none"/>
+<path d="M1011.75 325 L1011.75 393" stroke="#dce5ed" fill="none"/>
+<path d="M1105.0 325 L1105.0 393" stroke="#dce5ed" fill="none"/>
+<rect x="732" y="338" width="240.91004285714286" height="14" fill="#2063ba" rx="2"/>
+<text x="981.9100428571428" y="351" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">452,1</text>
+<rect x="732" y="363" width="188.49821428571428" height="14" fill="#b74a19" rx="2"/>
+<text x="929.4982142857143" y="376" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">353,8</text>
+<text x="34" y="433" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">Merge shuffle</text>
+<path d="M258.0 393 L258.0 461" stroke="#dce5ed" fill="none"/>
+<path d="M351.25 393 L351.25 461" stroke="#dce5ed" fill="none"/>
+<path d="M444.5 393 L444.5 461" stroke="#dce5ed" fill="none"/>
+<path d="M537.75 393 L537.75 461" stroke="#dce5ed" fill="none"/>
+<path d="M631.0 393 L631.0 461" stroke="#dce5ed" fill="none"/>
+<rect x="258" y="406" width="302.33489263" height="14" fill="#2063ba" rx="2"/>
+<text x="569.33489263" y="419" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">81,1</text>
+<rect x="258" y="431" width="296.94700833999997" height="14" fill="#b74a19" rx="2"/>
+<text x="563.9470083399999" y="444" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">79,6</text>
+<path d="M732.0 393 L732.0 461" stroke="#dce5ed" fill="none"/>
+<path d="M825.25 393 L825.25 461" stroke="#dce5ed" fill="none"/>
+<path d="M918.5 393 L918.5 461" stroke="#dce5ed" fill="none"/>
+<path d="M1011.75 393 L1011.75 461" stroke="#dce5ed" fill="none"/>
+<path d="M1105.0 393 L1105.0 461" stroke="#dce5ed" fill="none"/>
+<rect x="732" y="406" width="325.6023571428571" height="14" fill="#2063ba" rx="2"/>
+<text x="1066.602357142857" y="419" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">611,0</text>
+<rect x="732" y="431" width="322.05885714285716" height="14" fill="#b74a19" rx="2"/>
+<text x="1063.058857142857" y="444" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">604,4</text>
+<rect x="20" y="474" width="1160" height="38" fill="#e6eef7" rx="5"/>
+<text x="34" y="499" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">2 воркера  ·  3 ГиБ на воркер</text>
+<rect x="20" y="512" width="1160" height="68" fill="#f1f5fa" rx="0"/>
+<text x="34" y="552" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">Hash локально</text>
+<path d="M258.0 512 L258.0 580" stroke="#dce5ed" fill="none"/>
+<path d="M351.25 512 L351.25 580" stroke="#dce5ed" fill="none"/>
+<path d="M444.5 512 L444.5 580" stroke="#dce5ed" fill="none"/>
+<path d="M537.75 512 L537.75 580" stroke="#dce5ed" fill="none"/>
+<path d="M631.0 512 L631.0 580" stroke="#dce5ed" fill="none"/>
+<rect x="258" y="525" width="33.93114233" height="14" fill="#2063ba" rx="2"/>
+<text x="300.93114233" y="538" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">9,1</text>
+<rect x="258" y="550" width="36.660495229999995" height="14" fill="#b74a19" rx="2"/>
+<text x="303.66049523" y="563" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">9,8</text>
+<path d="M732.0 512 L732.0 580" stroke="#dce5ed" fill="none"/>
+<path d="M825.25 512 L825.25 580" stroke="#dce5ed" fill="none"/>
+<path d="M918.5 512 L918.5 580" stroke="#dce5ed" fill="none"/>
+<path d="M1011.75 512 L1011.75 580" stroke="#dce5ed" fill="none"/>
+<path d="M1105.0 512 L1105.0 580" stroke="#dce5ed" fill="none"/>
+<rect x="732" y="525" width="30.426142857142857" height="14" fill="#2063ba" rx="2"/>
+<text x="771.4261428571428" y="538" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">57,1</text>
+<rect x="732" y="550" width="28.401285714285713" height="14" fill="#b74a19" rx="2"/>
+<text x="769.4012857142857" y="563" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">53,3</text>
+<text x="34" y="620" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">Merge локально</text>
+<path d="M258.0 580 L258.0 648" stroke="#dce5ed" fill="none"/>
+<path d="M351.25 580 L351.25 648" stroke="#dce5ed" fill="none"/>
+<path d="M444.5 580 L444.5 648" stroke="#dce5ed" fill="none"/>
+<path d="M537.75 580 L537.75 648" stroke="#dce5ed" fill="none"/>
+<path d="M631.0 580 L631.0 648" stroke="#dce5ed" fill="none"/>
+<rect x="258" y="593" width="183.70915804999998" height="14" fill="#2063ba" rx="2"/>
+<text x="450.70915805" y="606" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">49,3</text>
+<rect x="258" y="618" width="178.11665715" height="14" fill="#b74a19" rx="2"/>
+<text x="445.11665715000004" y="631" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">47,8</text>
+<path d="M732.0 580 L732.0 648" stroke="#dce5ed" fill="none"/>
+<path d="M825.25 580 L825.25 648" stroke="#dce5ed" fill="none"/>
+<path d="M918.5 580 L918.5 648" stroke="#dce5ed" fill="none"/>
+<path d="M1011.75 580 L1011.75 648" stroke="#dce5ed" fill="none"/>
+<path d="M1105.0 580 L1105.0 648" stroke="#dce5ed" fill="none"/>
+<rect x="732" y="593" width="130.19298571428573" height="14" fill="#2063ba" rx="2"/>
+<text x="871.1929857142857" y="606" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">244,3</text>
+<rect x="732" y="618" width="123.90527142857144" height="14" fill="#b74a19" rx="2"/>
+<text x="864.9052714285715" y="631" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">232,5</text>
+<rect x="20" y="648" width="1160" height="68" fill="#f1f5fa" rx="0"/>
+<text x="34" y="688" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">Hash shuffle</text>
+<path d="M258.0 648 L258.0 716" stroke="#dce5ed" fill="none"/>
+<path d="M351.25 648 L351.25 716" stroke="#dce5ed" fill="none"/>
+<path d="M444.5 648 L444.5 716" stroke="#dce5ed" fill="none"/>
+<path d="M537.75 648 L537.75 716" stroke="#dce5ed" fill="none"/>
+<path d="M631.0 648 L631.0 716" stroke="#dce5ed" fill="none"/>
+<rect x="258" y="661" width="93.57928067" height="14" fill="#2063ba" rx="2"/>
+<text x="360.57928067" y="674" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">25,1</text>
+<rect x="258" y="686" width="93.59712126" height="14" fill="#b74a19" rx="2"/>
+<text x="360.59712126" y="699" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">25,1</text>
+<path d="M732.0 648 L732.0 716" stroke="#dce5ed" fill="none"/>
+<path d="M825.25 648 L825.25 716" stroke="#dce5ed" fill="none"/>
+<path d="M918.5 648 L918.5 716" stroke="#dce5ed" fill="none"/>
+<path d="M1011.75 648 L1011.75 716" stroke="#dce5ed" fill="none"/>
+<path d="M1105.0 648 L1105.0 716" stroke="#dce5ed" fill="none"/>
+<rect x="732" y="661" width="80.70654285714286" height="14" fill="#2063ba" rx="2"/>
+<text x="821.7065428571428" y="674" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">151,5</text>
+<rect x="732" y="686" width="80.09375714285714" height="14" fill="#b74a19" rx="2"/>
+<text x="821.0937571428572" y="699" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">150,3</text>
+<text x="34" y="756" font-size="17" fill="#17304a" text-anchor="start" font-weight="700">Merge shuffle</text>
+<path d="M258.0 716 L258.0 784" stroke="#dce5ed" fill="none"/>
+<path d="M351.25 716 L351.25 784" stroke="#dce5ed" fill="none"/>
+<path d="M444.5 716 L444.5 784" stroke="#dce5ed" fill="none"/>
+<path d="M537.75 716 L537.75 784" stroke="#dce5ed" fill="none"/>
+<path d="M631.0 716 L631.0 784" stroke="#dce5ed" fill="none"/>
+<rect x="258" y="729" width="210.92543874999998" height="14" fill="#2063ba" rx="2"/>
+<text x="477.92543875" y="742" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">56,5</text>
+<rect x="258" y="754" width="207.89558585999998" height="14" fill="#b74a19" rx="2"/>
+<text x="474.89558586" y="767" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">55,7</text>
+<path d="M732.0 716 L732.0 784" stroke="#dce5ed" fill="none"/>
+<path d="M825.25 716 L825.25 784" stroke="#dce5ed" fill="none"/>
+<path d="M918.5 716 L918.5 784" stroke="#dce5ed" fill="none"/>
+<path d="M1011.75 716 L1011.75 784" stroke="#dce5ed" fill="none"/>
+<path d="M1105.0 716 L1105.0 784" stroke="#dce5ed" fill="none"/>
+<rect x="732" y="729" width="191.56214285714285" height="14" fill="#2063ba" rx="2"/>
+<text x="932.5621428571428" y="742" font-size="15" fill="#2063ba" text-anchor="start" font-weight="700">359,5</text>
+<rect x="732" y="754" width="183.65987142857145" height="14" fill="#b74a19" rx="2"/>
+<text x="924.6598714285715" y="767" font-size="15" fill="#b74a19" text-anchor="start" font-weight="700">344,7</text>
+<text x="28" y="815" font-size="15" fill="#536780" text-anchor="start" font-weight="400">Локально — обе таблицы читаются в одном фрагменте Iceberg. Shuffle — обе стороны перераспределяются перед JOIN.</text>
+<text x="28" y="841" font-size="15" fill="#536780" text-anchor="start" font-weight="400">Для прерванных запросов время до ошибки исключено из сравнения. Лимит относится к user memory одного запроса.</text>
+</g></svg>
